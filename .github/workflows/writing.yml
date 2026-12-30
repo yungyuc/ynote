@@ -76,8 +76,8 @@ jobs:
       run: |
         INSTALL_PREFIX=${{ env.INSTALL_PREFIX }}
         echo "INSTALL_PREFIX=${INSTALL_PREFIX}"
-        #nsd/contrib/install.sh radare2 # skip to save time, for now
-        nsd/contrib/install.sh pybind11
+        #contrib/install.sh radare2 # skip to save time, for now
+        contrib/install.sh pybind11
 
     - name: show dependency
       run: |
