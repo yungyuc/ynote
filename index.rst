@@ -33,8 +33,8 @@ The experiences in the industries and open-source practices led me to conclude
 that code development is at the central of scientific computing.  In 2019, I
 started to organize the practices of building numerical software, i.e., the
 computer programs employing numerical methods to solve mathematical or physical
-problems, in :doc:`a course <nsd/index>`.  Useful information should be
-circulated among the practitioners.
+problems, in `a course <https://yungyuc.github.io/nsd/>`__.  Useful information
+should be circulated among the practitioners.
 
 .. _contact:
 

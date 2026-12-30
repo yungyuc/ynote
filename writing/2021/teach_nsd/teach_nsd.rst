@@ -45,4 +45,4 @@ the students like it, I will be happy to teach it.  If you are interested in
 writing code for solving interesting but not-so-computer-science problems, come
 take a look.  It's gonna be fun.
 
-.. [1] :doc:`../../../nsd/index`
+.. [1] https://yungyuc.github.io/nsd/
